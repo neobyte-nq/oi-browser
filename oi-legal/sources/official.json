@@ -1,0 +1,14 @@
+{
+  "FR": {
+    "name": "Légifrance",
+    "website": "https://www.legifrance.gouv.fr/",
+    "api": "https://piste.gouv.fr/",
+    "sync_enabled": false
+  },
+  "EU": {
+    "name": "EUR-Lex",
+    "website": "https://eur-lex.europa.eu/",
+    "api": "https://publications.europa.eu/",
+    "sync_enabled": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "32016R0679": {
+    "jurisdiction": "EU",
+    "url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0009.03/DOC_1",
+    "file": "GDPR_FR_2016.xhtml",
+    "sha256": "27a2248cf0cf7c79a3ec7eae30b6e871817230d9f577632fed915181642144c2"
+  },
+  "32024R1689": {
+    "jurisdiction": "EU",
+    "url": "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0009.03/DOC_1",
+    "file": "AI_ACT_FR_2024.xhtml",
+    "sha256": "d8b1a7775f597dc8d49a2bdc91af0dca3bc12ac558b97504685f9534660bb44e"
+  },
+  "02016R0679-20160504": {
+    "jurisdiction": "EU",
+    "url": "https://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0021.03/DOC_1",
+    "file": "GDPR_FR_CONSOLIDATED_20160504.xhtml",
+    "sha256": "fa7661d464cb4f3f9b4c62ae742c82ec6208b7bd0b8a07b21da2830a13f44a78",
+    "version_date": "2016-05-04",
+    "version_type": "historical_consolidation"
+  }
+}

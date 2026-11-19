@@ -1,0 +1,19 @@
+NEOBYTE O.I. Browser v0.10
+Copyright (C) 2026 Neobyte Construction FR · Toulouse, France
+https://www.neobyte.fr · office@neobyte.fr
+
+This program is free software: you can redistribute it and/or modify it under the
+terms of the GNU Affero General Public License version 3 (AGPL-3.0), see LICENSE.
+
+Third-party components (each under its own license):
+
+- Electron (https://www.electronjs.org/) — MIT License.
+  Installed by `npm install` into node_modules/ (not included in this repository).
+- SearXNG (https://github.com/searxng/searxng) — AGPL-3.0.
+  Installed separately into oi-search/searxng-src/ + oi-search/venv/ (not included),
+  tested with commit a7128d5d1d5af2837a68fbeaaee9c3e8391aa9cf (2026-11-14).
+- EasyPrivacy tracker list (https://easylist.to/) — dual licensed GPLv3 or CC BY-SA 3.0.
+  Local copy: oi-legal/trackere/easyprivacy.txt (source, version and sha256 in oi-legal/trackere/SURSA.md).
+- EU legal texts in oi-legal/database/legal.sqlite (GDPR, AI Act, French versions) —
+  from EUR-Lex (https://eur-lex.europa.eu/), © European Union, reuse authorised (Commission Decision 2011/833/EU).
+- Other npm libraries pulled by Electron — each under its own license (see node_modules/*/LICENSE).

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'">
+<title>NEOBYTE Search</title>
+<link rel="stylesheet" href="../stil/cupru.css">
+<style>
+header{padding:18px 28px;border-bottom:3px solid var(--cu);background:linear-gradient(#33251a,#17100b)}
+.brand{font-weight:700;letter-spacing:.12em;font-size:14px;color:var(--cu3);margin-bottom:12px}
+.brand span{color:var(--txt2);font-weight:400;letter-spacing:0}
+form{display:flex;gap:10px;max-width:900px}
+form input{flex:1;min-width:0;font-size:16px;border-radius:20px;padding:9px 16px}
+main{max-width:900px;padding:18px 28px 60px}
+#status{font-size:13px;color:var(--txt2);margin-bottom:14px}
+.r{margin-bottom:20px}
+.r a{color:var(--cu3);font-size:18px;text-decoration:none}
+.r a:hover{text-decoration:underline}
+.u{color:#a88f6c;font-size:12px;overflow-wrap:anywhere;margin:2px 0 4px}
+.c{color:var(--txt);font-size:14px;line-height:1.45}
+.e{color:#8fb7a0;font-size:12px;margin-top:4px}
+.n{color:var(--cu);font-size:12px;margin-right:6px}
+#more{display:none}
+.sug button{font-size:12px;padding:4px 9px;margin:0 6px 6px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">🔍 NEOBYTE SEARCH <span>· SearXNG local · open-source · O.I. Browser v0.10</span></div>
+  <form id="f"><input id="q" name="q" autocomplete="off" data-tp="search_placeholder" aria-label="Search"><button type="submit" data-t="search_button">Search</button></form>
+</header>
+<main>
+  <div id="status" data-t="search_hint"></div>
+  <div class="sug" id="sug"></div>
+  <div id="list"></div>
+  <button id="more" data-t="search_more"></button>
+</main>
+<script src="search.js"></script>
+</body>
+</html>

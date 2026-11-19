@@ -1,0 +1,11 @@
+/* v0.9 · stilul comun al paginilor interne (cupru / alama). */
+:root{--cu:#c8843f;--cu2:#8a5426;--cu3:#e7b778;--txt:#f1d9b0;--txt2:#d8c09a;--bg:#1a120c;--panel:#2a2019}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Georgia,"DejaVu Serif",serif}
+a{color:var(--cu3)}
+h1,h2,h3{color:var(--cu3);font-weight:700;letter-spacing:.5px}
+button,.btn{font:inherit;border:2px solid var(--cu);border-radius:9px;background:linear-gradient(#4a3322,#21170f);color:var(--cu3);padding:7px 14px;cursor:pointer}
+button:hover,.btn:hover{border-color:var(--cu3)}
+input{font:inherit;background:#120c08;color:var(--txt);border:2px solid var(--cu2);border-radius:8px;padding:8px 10px;outline:none}
+input:focus{border-color:var(--cu3)}
+.placa{border:3px solid var(--cu);border-radius:14px;background:linear-gradient(#33251a,#17100b);box-shadow:inset 0 0 0 2px #00000066,0 4px 10px #000}

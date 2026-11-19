@@ -1,0 +1,13 @@
+{
+  "name": "neobyte-oi-browser",
+  "version": "0.10.0",
+  "private": true,
+  "description": "Neobyte O.I. Browser v0.10 (steampunk, fara AI, file)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^44.7.2"
+  }
+}

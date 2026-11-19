@@ -1,0 +1,22 @@
+# dependinte (se instaleaza local)
+node_modules/
+oi-search/venv/
+oi-search/searxng-src/
+
+# setari locale cu cheia secreta SearXNG (se genereaza din settings.example.yml la prima pornire)
+oi-search/settings.yml
+oi-search/settings.yml.nou
+
+# jurnale, cache, profil
+*.log
+__pycache__/
+*.pyc
+oi09-profil.json
+profil/
+oi-legal/downloads/
+oi-legal/imports/
+
+# copii de siguranta
+*.bak*
+backup-*
+*.before-claude

@@ -1,0 +1,212 @@
+{
+  "_nota": "Texte pentru martorul O.I. Legal. De revizuit de un avocat. {n} = un număr.",
+  "formular_http_parola": {
+    "nivel": "grav",
+    "articol": "RGPD art. 5(1)(f), art. 32",
+    "fr": {
+      "titlu": "Mot de passe non chiffré",
+      "text": "Ce formulaire envoie votre mot de passe sans chiffrement (http) : possible risque, à vérifier.",
+      "recomandare": "Ne saisissez rien."
+    },
+    "en": {
+      "titlu": "Unencrypted password form",
+      "text": "This form sends your password without encryption (http): possible risk, to check.",
+      "recomandare": "Do not enter anything."
+    },
+    "ro": {
+      "titlu": "Parolă trimisă necriptat",
+      "text": "Acest formular trimite parola fără criptare (http): posibil risc, de verificat.",
+      "recomandare": "Nu introduceți nimic."
+    }
+  },
+  "formular_http_date": {
+    "nivel": "grav",
+    "articol": "RGPD art. 5(1)(f), art. 32",
+    "fr": {
+      "titlu": "Données personnelles non chiffrées",
+      "text": "Ce formulaire envoie des données personnelles (email, téléphone) sans chiffrement (http) : possible risque, à vérifier.",
+      "recomandare": "Ne saisissez pas vos données."
+    },
+    "en": {
+      "titlu": "Unencrypted personal data form",
+      "text": "This form sends personal data (email, phone) without encryption (http): possible risk, to check.",
+      "recomandare": "Do not enter personal data."
+    },
+    "ro": {
+      "titlu": "Date personale necriptate",
+      "text": "Acest formular trimite date personale (email, telefon) fără criptare (http): posibil risc, de verificat.",
+      "recomandare": "Nu introduceți date personale."
+    }
+  },
+  "tracker_inainte_click": {
+    "nivel": "grav",
+    "articol": "Directive ePrivacy 2002/58/CE art. 5(3) ; Loi Informatique et Libertés art. 82",
+    "fr": {
+      "titlu": "Traceurs avant votre clic",
+      "text": "{n} traceurs ou cookies de suivi ont été placés avant votre premier clic : possible, à vérifier.",
+      "recomandare": "Refusez les cookies ou quittez la page."
+    },
+    "en": {
+      "titlu": "Trackers before click",
+      "text": "{n} known trackers or tracking cookies were placed before your first click: possible issue, to check.",
+      "recomandare": "Reject cookies or leave the page."
+    },
+    "ro": {
+      "titlu": "Trackere înainte de click",
+      "text": "{n} trackere cunoscute sau cookie-uri de urmărire au fost puse înainte de orice click: posibil, de verificat.",
+      "recomandare": "Refuzați cookie-urile sau închideți pagina."
+    }
+  },
+  "platforme_non_ue": {
+    "nivel": "grav",
+    "articol": "RGPD art. 44",
+    "fr": {
+      "titlu": "Transfert hors UE",
+      "text": "Cette page envoie {n} requêtes vers des plateformes majeures hors UE (Google, Meta, Microsoft) : possible transfert de données, à vérifier.",
+      "recomandare": "Limitez ce que vous partagez ici."
+    },
+    "en": {
+      "titlu": "Non-EU platform requests",
+      "text": "This page sends {n} requests to major non-EU platforms (Google, Meta, Microsoft): possible data transfer, to check.",
+      "recomandare": "Limit what you share here."
+    },
+    "ro": {
+      "titlu": "Cereri către platforme non-UE",
+      "text": "Pagina trimite {n} cereri către platforme mari din afara UE (Google, Meta, Microsoft): posibil transfer de date, de verificat.",
+      "recomandare": "Limitați ce partajați pe această pagină."
+    }
+  },
+  "amprentare": {
+    "nivel": "grav",
+    "articol": "Directive ePrivacy 2002/58/CE art. 5(3)",
+    "fr": {
+      "titlu": "Empreinte de l’appareil",
+      "text": "Un script connu d’empreinte (fingerprinting) peut reconnaître votre appareil sans cookie : possible, à vérifier.",
+      "recomandare": "Évitez de vous connecter ici."
+    },
+    "en": {
+      "titlu": "Fingerprinting script",
+      "text": "A known fingerprinting script can recognise your device without cookies: possible, to check.",
+      "recomandare": "Avoid logging in on this page."
+    },
+    "ro": {
+      "titlu": "Script de amprentare",
+      "text": "Un script cunoscut de amprentare (fingerprinting) poate recunoaște aparatul fără cookie: posibil, de verificat.",
+      "recomandare": "Evitați să vă conectați pe această pagină."
+    }
+  },
+  "terti": {
+    "nivel": "minor",
+    "articol": "RGPD art. 13",
+    "fr": {
+      "titlu": "Éléments de tiers",
+      "text": "La page charge des éléments depuis {n} sites tiers : possible partage de données, à noter.",
+      "recomandare": "Pas d'urgence, à connaître."
+    },
+    "en": {
+      "titlu": "Third-party elements",
+      "text": "The page loads elements from {n} third-party sites: possible data sharing, to note.",
+      "recomandare": "No urgency, just to know."
+    },
+    "ro": {
+      "titlu": "Elemente de pe site-uri terțe",
+      "text": "Pagina încarcă elemente de la {n} site-uri terțe: posibilă partajare de date, de știut.",
+      "recomandare": "Nimic urgent, de știut."
+    }
+  },
+  "cookie_terte": {
+    "nivel": "minor",
+    "articol": "Directive ePrivacy 2002/58/CE art. 5(3)",
+    "fr": {
+      "titlu": "Cookies de tiers",
+      "text": "{n} cookies de sites tiers : possible collecte de données, à vérifier.",
+      "recomandare": "Vous pouvez les supprimer."
+    },
+    "en": {
+      "titlu": "Third-party cookies",
+      "text": "{n} cookies from third-party sites: possible data collection, to check.",
+      "recomandare": "You can delete them."
+    },
+    "ro": {
+      "titlu": "Cookie-uri de site-uri terțe",
+      "text": "{n} cookie-uri ale unor site-uri terțe: posibilă colectare de date, de verificat.",
+      "recomandare": "Le puteți șterge din setări."
+    }
+  },
+  "tracker_dupa_click": {
+    "nivel": "minor",
+    "articol": "RGPD art. 6, art. 7",
+    "fr": {
+      "titlu": "Traceurs après interaction",
+      "text": "{n} traceurs connus après votre interaction avec la page : possible, à vérifier.",
+      "recomandare": "Vérifiez ce que vous avez accepté."
+    },
+    "en": {
+      "titlu": "Trackers after interaction",
+      "text": "{n} known trackers were activated after your interaction: possible collection, to check.",
+      "recomandare": "Check what you accepted."
+    },
+    "ro": {
+      "titlu": "Trackere după interacțiune",
+      "text": "{n} trackere cunoscute au fost activate după interacțiunea dumneavoastră: posibilă colectare, de verificat.",
+      "recomandare": "Verificați ce ați acceptat."
+    }
+  },
+  "continut_mixt": {
+    "nivel": "minor",
+    "articol": "RGPD art. 32",
+    "fr": {
+      "titlu": "Contenu non sécurisé",
+      "text": "{n} éléments chargés sans chiffrement (http) sur une page https : possible, à noter.",
+      "recomandare": "Pas d’urgence ; ne saisissez pas de mot de passe."
+    },
+    "en": {
+      "titlu": "Unsecured content",
+      "text": "{n} elements loaded without encryption (http) on an https page: possible, to note.",
+      "recomandare": "No urgency; do not enter passwords."
+    },
+    "ro": {
+      "titlu": "Conținut necriptat",
+      "text": "{n} elemente încărcate fără criptare (http) pe o pagină https: posibil, de știut.",
+      "recomandare": "Nimic urgent, nu introduceți parole."
+    }
+  },
+  "amprentare_posibila": {
+    "nivel": "minor",
+    "articol": "Directive ePrivacy 2002/58/CE art. 5(3)",
+    "fr": {
+      "titlu": "Empreinte possible",
+      "text": "Un script peut faire une empreinte générale de l’appareil : possible, à noter.",
+      "recomandare": "À connaître pour votre sécurité."
+    },
+    "en": {
+      "titlu": "Possible fingerprinting",
+      "text": "A script may do general device fingerprinting: possible, to note.",
+      "recomandare": "To know for your safety."
+    },
+    "ro": {
+      "titlu": "Amprentare posibilă",
+      "text": "Un script poate face amprentare generală a aparatului: posibil, de știut.",
+      "recomandare": "De știut pentru securitate."
+    }
+  },
+  "descarcare_http": {
+    "nivel": "minor",
+    "articol": "RGPD art. 32",
+    "fr": {
+      "titlu": "Téléchargement non chiffré",
+      "text": "{n} fichier(s) téléchargé(s) sans chiffrement (http) : le contenu a pu être modifié en route, à vérifier.",
+      "recomandare": "Vérifiez le fichier avant de l’ouvrir."
+    },
+    "en": {
+      "titlu": "Unencrypted download",
+      "text": "{n} file(s) downloaded without encryption (http): the content may have been altered on the way, to check.",
+      "recomandare": "Check the file before opening it."
+    },
+    "ro": {
+      "titlu": "Descărcare necriptată",
+      "text": "{n} fișier(e) descărcat(e) fără criptare (http): conținutul putea fi schimbat pe drum, de verificat.",
+      "recomandare": "Verificați fișierul înainte să-l deschideți."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'">
+<title>strat</title>
+<style>
+/* v0.10 · stratul de deasupra paginii: meniu (click dreapta), propuneri, cautare in pagina, permisiune */
+html,body{margin:0;background:transparent;overflow:hidden;font:15px Georgia,"DejaVu Serif",serif;color:#f1d9b0;user-select:none}
+.box{margin:4px;border:2px solid #c8843f;border-radius:10px;background:linear-gradient(#2e2117,#1a120c);box-shadow:0 3px 9px #000a;overflow:hidden}
+.m button{display:block;width:100%;text-align:left;border:0;background:none;color:#f1d9b0;font:inherit;padding:6px 16px;height:32px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m button:hover,.m button.sel{background:#4a3322;color:#ffe3ad}
+.m button:disabled{opacity:.4;cursor:default;background:none}
+.m hr{border:0;border-top:1px solid #5a3b22;margin:4px 8px}
+.s button{display:flex;gap:10px;align-items:center;width:100%;border:0;background:none;color:#f1d9b0;font:inherit;padding:0 14px;height:40px;cursor:pointer;text-align:left}
+.s button:hover,.s button.sel{background:#4a3322}
+.s i{font-style:normal;width:18px;color:#c8843f;flex:none}
+.s b{font-weight:400;flex:none;max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.s span{color:#a88f6c;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.c{display:flex;gap:6px;align-items:center;padding:8px 10px}
+.c input{flex:1;min-width:0;font:inherit;background:#120c08;color:#f1d9b0;border:2px solid #8a5426;border-radius:16px;padding:6px 12px;outline:none}
+.c input:focus{border-color:#e7b778}
+.c em{font-style:normal;font-size:13px;color:#d8c09a;min-width:64px;text-align:center}
+.c button,.p button{font:inherit;font-size:14px;border:2px solid #c8843f;border-radius:8px;background:linear-gradient(#4a3322,#21170f);color:#e7b778;padding:3px 9px;cursor:pointer}
+.p{padding:12px 16px;margin:16px 14px 14px;background:#f6e7c8;color:#2a1a0c;border-color:#c8843f}
+.p .btns{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+.p button{background:#e9d2a6;color:#2a1a0c;border-color:#8a5426}
+</style></head><body><div id="root"></div><script src="strat.js"></script></body></html>

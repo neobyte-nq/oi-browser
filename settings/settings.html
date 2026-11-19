@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'">
+<title>Settings · NEOBYTE O.I.</title>
+<link rel="stylesheet" href="../stil/cupru.css">
+<style>
+main{max-width:980px;margin:0 auto;padding:10px 28px 40px}
+section{margin:18px 0;padding:14px 20px}
+section h2{margin:0 0 10px;font-size:22px}
+#lang{display:flex;border:2px solid var(--cu);border-radius:9px;overflow:hidden;width:max-content}
+#lang button{border:0;border-radius:0;background:none;font-weight:700;padding:7px 16px}
+#lang button.on{background:linear-gradient(var(--cu),var(--cu2));color:#1a0f06}
+#tiles{list-style:none;padding:0;margin:0}
+#tiles li{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #3a2a1d}
+#tiles .name{width:220px}
+#tiles .url{flex:1;color:var(--txt2);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#tiles button{padding:4px 10px}
+fieldset{border:2px solid var(--cu2);border-radius:10px;margin:12px 0;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 22px}
+legend{color:var(--cu3);padding:0 6px}
+.sw{display:flex;align-items:center;gap:8px;min-width:200px;cursor:pointer;margin:6px 0}
+#perms{list-style:none;padding:0;margin:0}#perms li{display:flex;gap:12px;align-items:center;padding:5px 0;border-bottom:1px solid #3a2a1d}#perms .o{flex:1;overflow-wrap:anywhere}#perms button{padding:3px 10px;font-size:13px}
+.sw input{accent-color:#c8843f;width:18px;height:18px}
+#msg{color:#9fe6b4;min-height:1.2em}
+.mic{color:var(--txt2);font-size:15px}
+</style></head><body><main>
+<h1 data-t="set_title"></h1>
+<section class="placa"><h2 data-t="set_lang"></h2><div id="lang"></div></section>
+<section class="placa"><h2 data-t="set_tiles"></h2><ul id="tiles"></ul><p id="tiles-empty" class="mic" hidden></p></section>
+<section class="placa"><h2 data-t="set_search"></h2><p class="mic" data-t="set_search_txt"></p><div id="engines"></div><p id="msg"></p></section>
+<section class="placa"><h2 data-t="set_browser"></h2>
+  <label class="sw"><input type="checkbox" data-set="restaurare"> <span data-t="set_restore"></span></label>
+  <label class="sw"><input type="checkbox" data-set="confirmInchidere"> <span data-t="set_confirm_close"></span></label>
+  <label class="sw"><input type="checkbox" data-set="devtools"> <span data-t="set_devtools"></span></label></section>
+<section class="placa"><h2 data-t="set_dl"></h2>
+  <label class="sw"><input type="checkbox" data-set="dlIntreaba"> <span data-t="set_dl_ask"></span></label>
+  <p class="mic"><span data-t="set_dl_folder"></span> : <b id="dl-dosar"></b> <button id="dl-schimba" data-t="set_dl_change"></button></p></section>
+<section class="placa"><h2 data-t="set_perms"></h2><ul id="perms"></ul><p id="perms-empty" class="mic" hidden></p></section>
+<section class="placa"><h2 data-t="set_ad_title"></h2><label class="sw"><input type="checkbox" id="ad-on"> <span data-t="set_ad"></span></label></section>
+<section class="placa"><h2 data-t="set_about"></h2><p class="mic" data-t="set_about_txt"></p></section>
+</main><script src="settings.js"></script></body></html>

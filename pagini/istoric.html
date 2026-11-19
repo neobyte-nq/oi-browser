@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'">
+<title>Historique · NEOBYTE O.I.</title>
+<link rel="stylesheet" href="../stil/cupru.css">
+<style>
+main{max-width:980px;margin:0 auto;padding:10px 28px 40px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.bar input{flex:1;min-width:240px;border-radius:20px}
+h3{margin:22px 0 6px;font-size:17px;border-bottom:1px solid var(--cu2);padding-bottom:4px}
+.h{display:flex;align-items:center;gap:12px;padding:5px 4px;border-radius:6px}
+.h:hover{background:#2a2019}
+.ora{color:var(--txt2);font-size:13px;width:48px;flex:none}
+.h a,.h span.t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-decoration:none}
+.u{color:#a88f6c;font-size:13px;flex:none;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.x{padding:2px 8px;font-size:12px}
+#empty{color:var(--txt2)}
+</style></head><body><main>
+<h1 data-t="hist_title"></h1>
+<div class="bar"><input id="q" data-tp="hist_search" autocomplete="off"><button id="del-hour" data-t="hist_del_hour"></button><button id="del-day" data-t="hist_del_day"></button><button id="del-all" data-t="hist_del_all"></button></div>
+<div id="list"></div><p id="empty" hidden></p>
+</main><script src="istoric.js"></script></body></html>

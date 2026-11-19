@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice">
+<!-- fundal provizoriu v0.9: zepelin + oras, siluete simple. Se inlocuieste cu start/fundal.png. -->
+<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2433"/><stop offset=".55" stop-color="#5a3420"/><stop offset="1" stop-color="#c7712a"/></linearGradient>
+<radialGradient id="s" cx=".82" cy=".72" r=".35"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="260" fill="url(#c)"/><rect width="1200" height="260" fill="url(#s)"/>
+<g fill="#24160d" opacity=".9"><ellipse cx="230" cy="70" rx="150" ry="38"/><path d="M80 70l-40-26v52zM190 104h90l-10 18h-70z"/><rect x="120" y="66" width="230" height="3" fill="#7a4a20"/></g>
+<g fill="#140c07"><path d="M0 260V200h40v-30h20v30h30v-60h14v-22h8v22h14v60h40v-40h30v40h50v-70h18v-30h10v30h18v70h60v-50h40v50h40v-90h10v-28h6v28h10v90h50v-40h40v40h60v-120h8v-40h6v40h8v120h40v-60h30v60h40v-80h20v-34h4v34h20v80h60v-50h40v50h50v-100h12v-44h6v44h12v100h40v-40h40v40h30V260z"/></g>
+</svg>

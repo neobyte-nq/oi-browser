@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'">
+<title>NEOBYTE Prospect</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#e9f2ff;font-family:system-ui,sans-serif;padding-bottom:90px}
+header{padding:18px 24px;background:#101c2d;border-bottom:1px solid #29445d}
+.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:.1em;font-size:13px;color:#75dfcc;margin-bottom:12px}
+.pulse{width:10px;height:10px;border-radius:50%;background:#61dfc0;box-shadow:0 0 16px #61dfc0}
+form{display:flex;gap:8px;max-width:980px}
+input,textarea{flex:1;min-width:0;padding:11px 14px;background:#091524;border:1px solid #34506a;border-radius:9px;color:#fff;font-size:15px;outline:none;font-family:inherit}
+input:focus,textarea:focus{border-color:#61dfc0}
+button{border:1px solid #34506a;background:#1c3046;color:#e9f2ff;border-radius:9px;padding:10px 14px;cursor:pointer;font-size:14px}
+button:hover{background:#284660}button:disabled{opacity:.45;cursor:default}
+.primary{background:#16594d;border-color:#61dfc0;color:#fff}.primary:hover{background:#1d7363}
+main{max-width:980px;padding:18px 24px}
+#status{font-size:12px;color:#91a9c2;margin-bottom:14px}
+.r{background:#0f1a2a;border:1px solid #1f3348;border-radius:12px;padding:12px 14px;margin-bottom:12px}
+.r a{color:#75dfcc;font-size:16px;text-decoration:none}.r a:hover{text-decoration:underline}
+.u{color:#91a9c2;font-size:12px;overflow-wrap:anywhere;margin:2px 0 6px}
+.c{color:#b8c8da;font-size:13px;line-height:1.4;margin-bottom:8px}
+.ph{font-size:13px;color:#e9f2ff;margin:4px 0}
+.em{display:flex;align-items:center;gap:10px;font-size:14px;padding:5px 0;border-top:1px dashed #1f3348}
+.em input{flex:none;width:18px;height:18px;accent-color:#61dfc0}
+.em .tag{font-size:12px;padding:2px 8px;border-radius:20px}
+.sent{background:#123b33;color:#75dfcc}.unsub{background:#3b1820;color:#ff9aa8}
+.em .x{margin-left:auto;font-size:11px;padding:3px 8px;color:#91a9c2;background:none}
+.none{font-size:12px;color:#5f7c97}
+#bar{position:fixed;left:0;right:0;bottom:0;background:#101c2d;border-top:1px solid #29445d;padding:12px 24px;display:flex;gap:10px;align-items:center}
+#count{font-size:14px;margin-right:auto}
+.modal{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;padding:20px}
+.box{background:#101c2d;border:1px solid #61dfc0;border-radius:14px;padding:18px;max-width:760px;width:100%;max-height:90vh;overflow:auto}
+.box h3{margin:0 0 10px;color:#75dfcc;font-size:15px}
+.box textarea{width:100%;min-height:300px;margin:8px 0;line-height:1.45}
+.box input{width:100%}
+.pre{white-space:pre-wrap;background:#091524;border:1px solid #29445d;border-radius:9px;padding:12px;font-size:14px;line-height:1.45}
+.row{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.hint{font-size:12px;color:#91a9c2}
+#more{display:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="pulse"></span> NEOBYTE <span style="color:#e9f2ff">PROSPECT</span> <span style="color:#91a9c2;font-weight:400;letter-spacing:0">· domeniu de interes → contacte → email · O.I. Browser v0.8</span></div>
+  <form id="f"><input id="q" autocomplete="off" placeholder="Domeniu de interes, ex: hôtels Toulouse" aria-label="Domeniu de interes"><button type="submit">Caută</button></form>
+</header>
+<main>
+  <div id="status">Scrie un domeniu de interes. O.I. caută, citește site-urile găsite și îți arată emailurile și telefoanele publice.</div>
+  <div id="list"></div>
+  <button id="more">Mai multe rezultate</button>
+</main>
+
+<div id="bar">
+  <span id="count">Selectate: 0</span>
+  <button id="edit">✎ Mesaj</button>
+  <button id="send" class="primary" disabled>✉ Send mail</button>
+</div>
+
+<div class="modal" id="m-edit"><div class="box">
+  <h3>Mesajul unic</h3>
+  <div class="hint">{firma} se înlocuiește singur cu numele firmei. Linia de dezabonare („STOP”) se adaugă automat la final.</div>
+  <input id="subj" aria-label="Subiect">
+  <textarea id="body" aria-label="Mesaj"></textarea>
+  <div class="row"><button id="edit-cancel">Închide</button><button id="edit-save" class="primary">Salvează</button></div>
+</div></div>
+
+<div class="modal" id="m-send"><div class="box">
+  <h3 id="send-title">Previzualizare</h3>
+  <div class="hint" id="send-from"></div>
+  <div class="pre" id="send-preview"></div>
+  <div class="hint" id="send-to" style="margin-top:10px"></div>
+  <div class="row"><button id="send-cancel">Înapoi</button><button id="send-ok" class="primary">Confirmă trimiterea</button></div>
+</div></div>
+
+<script src="prospect.js"></script>
+</body>
+</html>

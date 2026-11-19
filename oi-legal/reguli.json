@@ -1,0 +1,76 @@
+{
+  "_nota": "Pragurile martorului O.I. Legal (v0.9, fisa-002). Se pot schimba fara programare. Un prag sters = regula oprita. Lista de trackere: EasyPrivacy (trackere/easyprivacy.txt). Firmele mari si domeniile de amprentare de mai jos sunt scrise de atelier (nu vin din EasyPrivacy).",
+  "prag_terti": 5,
+  "prag_cookie_terte": 1,
+  "prag_tracker_inainte": 1,
+  "prag_platforme_non_ue": 5,
+  "prag_amprentare": 1,
+  "prag_tracker_dupa": 1,
+  "prag_continut_mixt": 1,
+  "prag_amprentare_posibila": 1,
+  "categorii_tracker": [
+    "Analytics",
+    "Cryptomining",
+    "FingerprintingInvasive",
+    "FingerprintingGeneral"
+  ],
+  "_firme_non_ue": "Orice cerere spre aceste domenii (si subdomeniile lor), de pe un site care nu e al lor, se numara la regula RGPD art. 44.",
+  "firme_non_ue": {
+    "Google": [
+      "google.com",
+      "google-analytics.com",
+      "googletagmanager.com",
+      "googletagservices.com",
+      "googlesyndication.com",
+      "googleadservices.com",
+      "doubleclick.net",
+      "googleapis.com",
+      "gstatic.com",
+      "googleusercontent.com",
+      "youtube.com",
+      "ytimg.com",
+      "youtube-nocookie.com",
+      "recaptcha.net"
+    ],
+    "Meta": [
+      "facebook.com",
+      "facebook.net",
+      "fbcdn.net",
+      "instagram.com",
+      "cdninstagram.com",
+      "whatsapp.net",
+      "whatsapp.com"
+    ],
+    "Microsoft": [
+      "microsoft.com",
+      "bing.com",
+      "clarity.ms",
+      "msn.com",
+      "live.com",
+      "linkedin.com",
+      "licdn.com",
+      "azureedge.net"
+    ],
+    "Amazon": [
+      "amazon-adsystem.com"
+    ],
+    "TikTok": [
+      "tiktok.com",
+      "tiktokcdn.com",
+      "byteoversea.com"
+    ]
+  },
+  "_amprentare": "Scripturi cunoscute de amprentare (fingerprinting) a aparatului.",
+  "amprentare_invaziva": [
+    "fpjs.io",
+    "fpcdn.io",
+    "openfpcdn.io",
+    "fingerprint.com",
+    "fingerprintjs.com",
+    "online-metrix.net",
+    "iovation.com",
+    "iesnare.com"
+  ],
+  "amprentare_generala": [],
+  "prag_descarcare_http": 1
+}

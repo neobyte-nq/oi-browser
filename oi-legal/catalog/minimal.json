@@ -1,0 +1,22 @@
+{
+  "documents": [
+    {
+      "jurisdiction": "EU",
+      "official_id": "32016R0679",
+      "title": "Regulamentul general privind protecția datelor (GDPR)",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "jurisdiction": "EU",
+      "official_id": "32024R1689",
+      "title": "Regulamentul privind inteligența artificială (AI Act)",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "jurisdiction": "FR",
+      "official_id": "JORFTEXT000000886460",
+      "title": "Loi Informatique et Libertés",
+      "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000886460"
+    }
+  ]
+}

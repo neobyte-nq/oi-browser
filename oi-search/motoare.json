@@ -1,0 +1,212 @@
+{
+  "_nota": "Motoarele pe care le intreaba NEOBYTE Search (v0.9). on = pornit. grup: open = open-source / necomercial; altele = independente comerciale; gm = Google, Microsoft si cele bazate pe ele. Se schimba din Settings > Cautare; settings.yml se rescrie singur din acest fisier.",
+  "motoare": [
+    {
+      "name": "wikipedia",
+      "label": "Wikipedia",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "wikidata",
+      "label": "Wikidata",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "wiktionary",
+      "label": "Wiktionary",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "wikinews",
+      "label": "Wikinews",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "marginalia",
+      "label": "Marginalia (API key)",
+      "grup": "open",
+      "on": false,
+      "extra": {
+        "inactive": false
+      }
+    },
+    {
+      "name": "mwmbl",
+      "label": "Mwmbl",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "yacy",
+      "label": "YaCy",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "wiby",
+      "label": "Wiby",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "openstreetmap",
+      "label": "OpenStreetMap",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "photon",
+      "label": "Photon (OpenStreetMap)",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "arxiv",
+      "label": "arXiv",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "openalex",
+      "label": "OpenAlex",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "openlibrary",
+      "label": "Open Library",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "arch linux wiki",
+      "label": "Arch Linux Wiki",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "mdn",
+      "label": "MDN (Mozilla)",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "sepiasearch",
+      "label": "SepiaSearch (PeerTube)",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "codeberg",
+      "label": "Codeberg",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "pypi",
+      "label": "PyPI",
+      "grup": "open",
+      "on": true
+    },
+    {
+      "name": "mojeek",
+      "label": "Mojeek",
+      "grup": "altele",
+      "on": false,
+      "extra": {
+        "inactive": false
+      }
+    },
+    {
+      "name": "brave",
+      "label": "Brave Search",
+      "grup": "altele",
+      "on": false
+    },
+    {
+      "name": "stackoverflow",
+      "label": "Stack Overflow",
+      "grup": "altele",
+      "on": false
+    },
+    {
+      "name": "hackernews",
+      "label": "Hacker News",
+      "grup": "altele",
+      "on": false
+    },
+    {
+      "name": "google",
+      "label": "Google",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "google news",
+      "label": "Google News",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "google scholar",
+      "label": "Google Scholar",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "youtube",
+      "label": "YouTube",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "startpage",
+      "label": "Startpage (Google)",
+      "grup": "gm",
+      "on": false,
+      "extra": {
+        "inactive": false
+      }
+    },
+    {
+      "name": "bing",
+      "label": "Bing",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "bing news",
+      "label": "Bing News",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "duckduckgo",
+      "label": "DuckDuckGo (Bing)",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "yahoo",
+      "label": "Yahoo (Bing)",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "qwant",
+      "label": "Qwant (Bing)",
+      "grup": "gm",
+      "on": false
+    },
+    {
+      "name": "github",
+      "label": "GitHub (Microsoft)",
+      "grup": "gm",
+      "on": false
+    }
+  ]
+}

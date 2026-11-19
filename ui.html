@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>NEOBYTE O.I. Browser</title>
+<style>
+/* v0.9 · rama steampunk: cupru, teava, roata dintata, manometru, lampa. Pagina web sta in #ecran. */
+:root{--cu:#c8843f;--cu2:#8a5426;--cu3:#e7b778;--txt:#f1d9b0;--sus:202px;--st:92px;--dr:22px;--jos:46px}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:radial-gradient(circle at 20% 10%,#3b2a1c,#140e0a 70%);font-family:Georgia,"DejaVu Serif",serif;color:var(--txt);user-select:none}
+.frame{position:fixed;inset:4px;border:7px solid var(--cu2);border-radius:20px;box-shadow:inset 0 0 0 2px var(--cu3),inset 0 0 30px #000,0 0 0 2px #3a2412;pointer-events:none}
+.gear{position:fixed;left:14px;top:12px;width:70px;height:70px;border-radius:50%;background:radial-gradient(#1a120c 0 23px,var(--cu3) 23px 25px,transparent 25px),repeating-conic-gradient(var(--cu2) 0 10deg,var(--cu) 10deg 20deg);display:grid;place-items:center;box-shadow:0 0 10px #000;animation:rot 60s linear infinite}
+.gear img{width:40px;height:40px;object-fit:contain;filter:drop-shadow(0 0 3px #000);animation:rot 60s linear infinite reverse}
+@keyframes rot{to{transform:rotate(360deg)}}
+.top{position:fixed;left:var(--st);right:var(--dr);top:12px;height:58px;display:flex;align-items:center;gap:14px}
+.brand h1{margin:0;font-size:30px;letter-spacing:3px;color:var(--cu3);text-shadow:0 2px 0 #4a2a10,0 0 12px #000;line-height:1}
+.brand small{letter-spacing:5px;color:var(--cu);font-size:12px}
+.sp{flex:1}
+.lang{display:flex;border:2px solid var(--cu);border-radius:9px;overflow:hidden;background:#20160f}
+.lang button{border:0;background:none;padding:6px 13px;font:700 13px Georgia,serif;color:var(--cu3);cursor:pointer}
+.lang button.on{background:linear-gradient(var(--cu),var(--cu2));color:#1a0f06}
+.ver{border:2px solid var(--cu);border-radius:8px;padding:5px 10px;color:var(--cu3);font-size:13px}
+.tabs{position:fixed;left:var(--st);right:var(--dr);top:74px;height:38px;display:flex;gap:12px}
+.tab{flex:1;border:2px solid var(--cu);border-radius:12px 12px 7px 7px;background:linear-gradient(#3a2a1d,#1c140e);display:flex;align-items:center;justify-content:center;gap:10px;font:16px Georgia,serif;color:var(--txt);box-shadow:inset 0 1px 0 var(--cu3);cursor:pointer}
+.tab:hover{border-color:var(--cu3)}
+.tab.on{background:linear-gradient(#1f5566,#0c2a33);border-color:#5ee0ff;box-shadow:0 0 12px #3cf8,inset 0 1px 0 #9ef}
+.addr{position:fixed;left:var(--st);right:var(--dr);top:118px;height:42px;display:flex;gap:9px;align-items:center}
+.nb{width:48px;height:40px;border:2px solid var(--cu);border-radius:9px;background:linear-gradient(#4a3322,#21170f);display:grid;place-items:center;font-size:19px;color:var(--cu3);cursor:pointer;padding:0}
+.nb:hover{border-color:var(--cu3)}.nb:disabled{opacity:.45;cursor:default}
+.bar{flex:1;height:40px;border:2px solid var(--cu);border-radius:20px;background:#120c08;display:flex;align-items:center;padding:0 14px;gap:10px}
+.bar span{color:var(--cu);font-size:15px;white-space:nowrap}
+.bar span.nesigur{color:#ff9b8f;font-size:12px;border:1px solid #b3261e;border-radius:6px;padding:1px 5px}
+.bar span.sigur{color:#8fd6a5}
+/* v0.10 · banda de file */
+.file{position:fixed;left:var(--st);right:var(--dr);top:164px;height:32px;display:flex;gap:4px;align-items:flex-end;overflow:hidden}
+.fila{flex:0 1 210px;min-width:44px;height:30px;display:flex;align-items:center;gap:7px;padding:0 6px 0 10px;border:2px solid var(--cu2);border-bottom:0;border-radius:10px 10px 0 0;background:linear-gradient(#2a1d14,#17100b);color:#c9b08a;font:13px Georgia,serif;cursor:pointer}
+.fila:hover{color:var(--txt);border-color:var(--cu)}
+.fila.on{background:linear-gradient(#4a3322,#2a1d14);color:#ffe3ad;border-color:var(--cu3);height:32px}
+.fila img,.fila .ic{width:16px;height:16px;flex:none;object-fit:contain;font-size:13px;line-height:16px;text-align:center;color:var(--cu)}
+.fila .ic.roata{animation:rot 1s linear infinite}
+.fila .tt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fila .x{border:0;background:none;color:inherit;font-size:13px;padding:0 3px;cursor:pointer;border-radius:4px}
+.fila .x:hover{background:#5a3b22}
+.fila.drag{opacity:.4}
+.plus{flex:none;width:32px;height:28px;border:2px solid var(--cu2);border-radius:8px;background:linear-gradient(#3a2a1d,#1c140e);color:var(--cu3);font-size:18px;line-height:1;cursor:pointer;margin-bottom:2px}
+.plus:hover{border-color:var(--cu3)}
+.dl{position:relative}
+.dl b{position:absolute;top:-6px;right:-6px;min-width:18px;height:18px;border-radius:9px;background:#c8843f;color:#1a0f06;font:700 11px/18px Georgia;padding:0 4px;display:none}
+.dl i{position:absolute;left:4px;right:4px;bottom:3px;height:3px;background:#3a2a1d;border-radius:2px;overflow:hidden;display:none}
+.dl i u{display:block;height:100%;width:0;background:#e7b778}
+.privat{border:2px solid #b07ad8;color:#e0c6f5;border-radius:8px;padding:5px 10px;font-size:13px;letter-spacing:2px;display:none}
+body.esteprivat .privat{display:block}
+body.esteprivat{background:radial-gradient(circle at 20% 10%,#33223b,#120d14 70%)}
+.bar input{flex:1;min-width:0;border:0;outline:0;background:none;color:var(--txt);font:16px Georgia,"DejaVu Serif",serif}
+.bar input::placeholder{color:#9c8463}
+.bar:focus-within{border-color:var(--cu3);box-shadow:0 0 8px #e7b77866}
+.legal{width:40px;height:40px;border-radius:50%;border:2px solid #4fd17a;display:grid;place-items:center;font-size:19px;background:#0f2a18;box-shadow:0 0 9px #4fd17a88;color:#bff5cf;cursor:pointer;padding:0}
+.legal.minor,.legal.grav{border-color:#e0483d;background:#3a1210;box-shadow:0 0 10px #e0483d99;color:#ffd2cc}
+.legal.grav{animation:puls 1.6s ease-in-out 3}
+@keyframes puls{50%{box-shadow:0 0 22px #ff5a4d}}
+#ecran{position:fixed;left:calc(var(--st) - 4px);right:calc(var(--dr) - 4px);top:calc(var(--sus) - 4px);bottom:calc(var(--jos) - 4px);border:3px solid var(--cu);border-radius:12px;background:#1a120c;box-shadow:0 0 0 1px #3a2412,0 6px 16px #000}
+.side{position:fixed;left:22px;top:104px;bottom:58px;width:52px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.lamp{width:34px;height:70px;border-radius:16px;border:3px solid var(--cu);background:radial-gradient(#ffd37a,#c76a10 60%,#3a1d0a);box-shadow:0 0 24px #ffb34788;animation:lampa 5s ease-in-out infinite}
+@keyframes lampa{50%{box-shadow:0 0 34px #ffb347bb}}
+.pipe{width:12px;flex:1;background:linear-gradient(90deg,var(--cu2),var(--cu3),var(--cu2));border-radius:6px}
+.gauge{width:56px;height:56px;border-radius:50%;border:4px solid var(--cu);background:#e9dcc0;position:relative;flex:none}
+.gauge i{position:absolute;left:24px;top:8px;width:3px;height:21px;background:#222;transform-origin:1.5px 20px;transform:rotate(-50deg);transition:transform 1.2s}
+.foot{position:fixed;left:var(--st);right:var(--dr);bottom:14px;display:flex;justify-content:space-between;font-size:13px;color:var(--cu);letter-spacing:1px}
+#toast{position:fixed;right:90px;top:178px;background:#f6e7c8;color:#2a1a0c;border:2px solid var(--cu);border-radius:9px;padding:6px 12px;font-size:14px;display:none;z-index:5}
+</style></head><body>
+<div class="frame"></div>
+<div class="gear"><img src="stil/emblema.png" alt="NEOBYTE"></div>
+<div class="side"><div class="lamp"></div><div class="pipe"></div><div class="gauge"><i id="ac"></i></div></div>
+<div class="top"><div class="brand"><h1>NEOBYTE O.I.</h1><small data-t="subtitle">BROWSER · LINUX BETA</small></div><div class="sp"></div>
+  <div class="privat" id="privat" data-ti="private_note"><span data-t="private">PRIVÉ</span></div><div class="lang" id="lang"></div><div class="ver">v0.10</div></div>
+<div class="tabs">
+  <button class="tab" data-tab="start">⌂ <span data-t="tab_start">Start</span></button>
+  <button class="tab" data-tab="search">🔍 <span data-t="tab_search">Search</span></button>
+  <button class="tab" data-tab="legal">⚖ <span data-t="tab_legal">O.I. Legal</span></button>
+  <button class="tab" data-tab="settings">⚙ <span data-t="tab_settings">Settings</span></button>
+</div>
+<div class="addr">
+  <button class="nb" id="back" data-ti="back">←</button><button class="nb" id="forward" data-ti="forward">→</button>
+  <button class="nb" id="reload" data-ti="reload">↻</button><button class="nb" id="home" data-ti="home">⌂</button>
+  <label class="bar" id="barbox"><span id="lacat">🔍</span><input id="address" data-tp="address_placeholder" spellcheck="false" autocomplete="off"></label>
+  <button class="nb" id="add" data-ti="add_current">☆+</button>
+  <button class="nb dl" id="dl" data-ti="dl_title">⬇<b id="dl-n"></b><i id="dl-p"><u></u></i></button>
+  <button class="legal" id="legal" data-ti="legal_green">⚖</button>
+</div>
+<div class="file" id="file"></div>
+<div id="ecran"></div>
+<div class="foot"><span data-t="foot_left">NEOBYTE Construction</span><span data-t="foot_mid">“TECHNOLOGY SERVING HUMAN FREEDOM”</span><span data-t="foot_right">Linux Beta · v0.10</span></div>
+<div id="toast"></div>
+<script>
+'use strict';
+const $ = (id) => document.getElementById(id);
+let T = {}, nivel = 'verde';
+function texte(data) {
+  T = data.t; document.documentElement.lang = data.lang;
+  for (const el of document.querySelectorAll('[data-t]')) if (T[el.dataset.t]) el.textContent = T[el.dataset.t];
+  for (const el of document.querySelectorAll('[data-tp]')) el.placeholder = T[el.dataset.tp] || '';
+  for (const el of document.querySelectorAll('[data-ti]')) el.title = T[el.dataset.ti] || '';
+  const box = $('lang'); box.replaceChildren();
+  for (const l of data.langs || ['fr', 'en', 'ro']) {
+    const b = document.createElement('button'); b.textContent = l.toUpperCase(); if (l === data.lang) b.className = 'on';
+    b.onclick = () => window.oi.setLang(l); box.appendChild(b);
+  }
+  arataLegal();
+}
+window.oi.prefs().then(texte);
+window.oi.onLang((d) => texte({ ...d, langs: ['fr', 'en', 'ro'] }));
+
+const address = $('address');
+if (new URLSearchParams(location.search).get('privat') === '1') document.body.classList.add('esteprivat');
+// propunerile din istoric si din dalele Start, in stratul de sub bara de adresa
+let sug = [], sel = -1, sugTimer = null, ultimaAdresa = '';
+function cereSugestii() {
+  clearTimeout(sugTimer);
+  sugTimer = setTimeout(async () => {
+    const r = $('barbox').getBoundingClientRect();
+    sug = await window.oi.sugestii(address.value, { x: r.left + 10, y: r.bottom + 2, w: Math.min(r.width - 20, 760) });
+    sel = -1;
+  }, 120);
+}
+address.addEventListener('input', cereSugestii);
+address.addEventListener('focus', () => { ultimaAdresa = address.value; address.select(); });
+address.addEventListener('blur', () => setTimeout(() => { window.oi.sugestiiAscunde(); sug = []; }, 300));
+address.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowDown' && sug.length) { e.preventDefault(); sel = (sel + 1) % sug.length; window.oi.sugestiiSel(sel); address.value = sug[sel].url; }
+  else if (e.key === 'ArrowUp' && sug.length) { e.preventDefault(); sel = sel <= 0 ? sug.length - 1 : sel - 1; window.oi.sugestiiSel(sel); address.value = sug[sel].url; }
+  else if (e.key === 'Enter') { window.oi.sugestiiAscunde(); sug = []; window.oi.navigate(address.value); }
+  else if (e.key === 'Escape') { window.oi.sugestiiAscunde(); sug = []; address.value = ultimaAdresa; address.select(); }
+});
+window.oi.onSugestiiInchise(() => { sug = []; sel = -1; });
+window.oi.onFocusAddress(() => { address.focus(); address.select(); });
+for (const a of ['back', 'forward', 'reload', 'home']) $(a).onclick = () => window.oi[a]();
+for (const b of document.querySelectorAll('.tab')) b.onclick = () => window.oi.tab(b.dataset.tab);
+$('dl').onclick = () => window.oi.downloadsOpen();
+window.oi.onDl((d) => {
+  $('dl-n').style.display = d.n ? 'block' : 'none'; $('dl-n').textContent = d.n || '';
+  $('dl-p').style.display = d.n && d.p >= 0 ? 'block' : 'none'; $('dl-p').firstChild.style.width = Math.round((d.p || 0) * 100) + '%';
+});
+window.oi.onDlNou((nume) => { const t = $('toast'); t.textContent = '⬇ ' + nume; t.style.display = 'block'; setTimeout(() => { t.style.display = 'none'; }, 2500); });
+
+// banda de file: click = activeaza, rotita/× = inchide, tragere = muta, + = fila noua
+let trag = null;
+window.oi.onTabs((lista) => {
+  const box = $('file');
+  box.replaceChildren();
+  lista.forEach((f, i) => {
+    const d = document.createElement('div');
+    d.className = 'fila' + (f.activ ? ' on' : '');
+    d.draggable = true;
+    d.title = f.titlu;
+    if (f.incarca) { const ic = document.createElement('span'); ic.className = 'ic roata'; ic.textContent = '⚙'; d.append(ic); }
+    else if (f.favicon) { const im = document.createElement('img'); im.src = f.favicon; im.alt = ''; d.append(im); }
+    else { const ic = document.createElement('span'); ic.className = 'ic'; ic.textContent = f.intern ? '⌂' : '◎'; d.append(ic); }
+    const tt = document.createElement('span'); tt.className = 'tt'; tt.textContent = f.titlu; d.append(tt);
+    const x = document.createElement('button'); x.className = 'x'; x.textContent = '✕'; x.title = T.tab_close || '';
+    x.onclick = (e) => { e.stopPropagation(); window.oi.tabClose(f.id); };
+    d.append(x);
+    d.onclick = () => window.oi.tabActivate(f.id);
+    d.onauxclick = (e) => { if (e.button === 1) { e.preventDefault(); window.oi.tabClose(f.id); } };
+    d.ondragstart = (e) => { trag = f.id; d.classList.add('drag'); e.dataTransfer.effectAllowed = 'move'; };
+    d.ondragend = () => { d.classList.remove('drag'); trag = null; };
+    d.ondragover = (e) => { e.preventDefault(); };
+    d.ondrop = (e) => { e.preventDefault(); if (trag !== null && trag !== f.id) window.oi.tabMove(trag, i); };
+    box.append(d);
+  });
+  const p = document.createElement('button'); p.className = 'plus'; p.textContent = '+'; p.title = T.tab_new || '';
+  p.onclick = () => window.oi.tabNew();
+  box.append(p);
+});
+$('add').onclick = async () => {
+  if (!(await window.oi.addCurrent())) return;
+  const t = $('toast'); t.textContent = T.added_current || '✓'; t.style.display = 'block';
+  setTimeout(() => { t.style.display = 'none'; }, 2200);
+};
+$('legal').onclick = () => window.oi.legalToggle();
+
+window.oi.onState((s) => {
+  // bara se actualizeaza si cand are cursorul, daca utilizatorul n-a scris nimic in ea
+  if (document.activeElement !== address || address.value === ultimaAdresa) { address.value = s.url || ''; ultimaAdresa = address.value; }
+  const l = $('lacat');
+  l.className = s.sigur === 'da' ? 'sigur' : s.sigur === 'nu' ? 'nesigur' : '';
+  l.textContent = s.sigur === 'da' ? '🔒' : s.sigur === 'nu' ? '⚠ ' + (T.not_secure || 'http') : '🔍';
+  l.title = s.sigur === 'da' ? (T.secure || '') : '';
+  $('reload').textContent = s.loading ? '✕' : '↻';
+  document.title = (s.title ? s.title + ' — ' : '') + 'NEOBYTE O.I. Browser';
+  $('back').disabled = !s.canGoBack; $('forward').disabled = !s.canGoForward;
+  for (const b of document.querySelectorAll('.tab')) b.classList.toggle('on', b.dataset.tab === s.tab);
+});
+function arataLegal() {
+  const b = $('legal'); b.className = 'legal ' + (nivel === 'verde' ? '' : nivel);
+  b.title = T[nivel === 'verde' ? 'legal_green' : nivel === 'grav' ? 'legal_grave' : 'legal_red'] || '';
+  $('ac').style.transform = 'rotate(' + (nivel === 'verde' ? -50 : nivel === 'minor' ? 10 : 60) + 'deg)';   // manometrul arata si el
+}
+window.oi.onLegal((s) => { nivel = s.nivel; arataLegal(); });
+</script></body></html>

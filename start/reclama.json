@@ -1,0 +1,10 @@
+{
+  "_nota": "Reclama Neobyte de pe pagina Start. Totul local: text + imagine. Fara retele de reclame, fara urmarire. Se schimba direct aici.",
+  "link": "https://www.neobyte.fr/",
+  "imagine": "reclama.png",
+  "texte": {
+    "fr": { "titlu": "NEOBYTE", "text": "Réseaux et serveurs · IA locale et intégrations · whc, votre cloud à la maison", "buton": "neobyte.fr →" },
+    "en": { "titlu": "NEOBYTE", "text": "Networks and servers · Local AI and integrations · whc, your cloud at home", "buton": "neobyte.fr →" },
+    "ro": { "titlu": "NEOBYTE", "text": "Rețele și servere · AI local și integrări · whc, cloud-ul tău de acasă", "buton": "neobyte.fr →" }
+  }
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'">
+<title>Start · NEOBYTE O.I.</title>
+<link rel="stylesheet" href="../stil/cupru.css">
+<style>
+body{padding:0 0 18px}
+.hero{height:230px;position:relative;background:url(fundal.png) center/cover no-repeat,url(silueta.svg) center bottom/cover no-repeat,#2a1a10;display:grid;place-items:center;text-align:center;border-bottom:3px solid var(--cu)}
+.hero h1{margin:0;font-size:48px;letter-spacing:6px;background:linear-gradient(#ffe3ad,#c8843f 60%,#8a5426);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 2px #000)}
+.hero p{margin:6px 0 0;font-size:24px;letter-spacing:2px;color:#f6e2bd;text-shadow:0 2px 4px #000;border-top:1px solid #5ee0ff66;padding-top:8px}
+#tiles{display:flex;flex-wrap:wrap;gap:22px;padding:22px 28px 6px}
+.tile{flex:1 1 200px;max-width:calc(25% - 17px);min-width:180px;height:112px;border:3px solid var(--cu);border-radius:14px;background:linear-gradient(#3a2a1d,#1b130d);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;box-shadow:inset 0 0 0 2px #00000066,0 4px 10px #000;color:var(--txt);text-decoration:none;font:18px Georgia,serif;cursor:pointer;padding:6px}
+.tile:hover{border-color:var(--cu3);box-shadow:0 0 12px #e7b77855,inset 0 0 0 2px #00000066}
+.tile .plus{width:48px;height:48px;border-radius:50%;border:3px dashed var(--cu3);display:grid;place-items:center;font-size:32px;color:var(--cu3);line-height:1}
+.tile .fav{width:44px;height:44px;border-radius:50%;border:3px solid var(--cu3);object-fit:contain;background:#120c08;padding:6px}
+.tile .letter{display:grid;place-items:center;font-size:24px;color:var(--cu3);font-weight:700}
+.tile .name{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row2{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:16px 28px 6px}
+.card{height:104px;display:flex;align-items:center;gap:16px;padding:0 20px;text-decoration:none;color:var(--txt)}
+.card:hover{border-color:var(--cu3)}
+.card .ic{width:66px;height:66px;flex:none;border-radius:50%;border:3px solid var(--cu3);display:grid;place-items:center;font-size:32px;background:radial-gradient(#5a3b22,#241810)}
+.card h3{margin:0;font-size:24px}.card p{margin:4px 0 0;font-size:15px;color:var(--txt2)}
+.ad{margin:16px 28px 0;border:3px solid var(--cu3);border-radius:12px;background:linear-gradient(90deg,#7a4a20,#c8843f 50%,#7a4a20);color:#1a0f06;display:flex;align-items:center;gap:18px;padding:10px 28px;position:relative;box-shadow:inset 0 0 12px #3a1d0a;text-decoration:none}
+.ad:before,.ad:after{content:"";position:absolute;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:radial-gradient(#ffe2a8,#6b3c14)}
+.ad:before{left:8px}.ad:after{right:8px}
+.ad i{font-style:italic;opacity:.8}
+.ad-x{position:absolute;top:-11px;right:-11px;width:26px;height:26px;padding:0;border-radius:50%;border:2px solid var(--cu3);background:#21170f;color:var(--cu3);font:700 16px/1 Georgia,serif;cursor:pointer}
+.ad-x:hover{background:#3a2a1d}
+.ad img{height:52px;width:52px;object-fit:contain;border-radius:8px;background:#1a0f06}
+.ad b{font-size:22px}.ad em{font-style:normal;font-size:16px;flex:1}.ad u{font-weight:700;text-decoration:none;border:2px solid #1a0f06;border-radius:8px;padding:6px 14px;white-space:nowrap}
+dialog{border:3px solid var(--cu);border-radius:14px;background:linear-gradient(#3a2a1d,#1b130d);color:var(--txt);padding:18px 22px;min-width:380px}
+dialog::backdrop{background:#000a}
+dialog h2{margin:0 0 12px}dialog label{display:block;margin:10px 0 4px;color:var(--txt2)}dialog input{width:100%}
+#dlg-err{color:#ff9b8f;min-height:1.2em;margin:8px 0}
+.actions{display:flex;gap:10px;justify-content:flex-end}
+#menu{position:fixed;z-index:9;display:flex;flex-direction:column;border:2px solid var(--cu);border-radius:10px;background:#21170f;overflow:hidden;box-shadow:0 6px 18px #000}
+#menu[hidden]{display:none}
+#menu button{border:0;border-radius:0;background:none;text-align:left;padding:9px 16px}
+#menu button:hover{background:#3a2a1d}
+@media (max-width:900px){.row2{grid-template-columns:1fr}.tile{max-width:none}}
+</style></head><body>
+<div class="hero"><div><h1 data-t="hero_title">NEOBYTE O.I. BROWSER</h1><p data-t="hero_motto"></p></div></div>
+<div id="tiles"></div>
+<div class="row2">
+  <a class="card placa" href="../oi-search/search.html"><div class="ic">🔍</div><div><h3 data-t="card_search"></h3><p data-t="card_search_txt"></p></div></a>
+  <a class="card placa" href="../oi-prospect/prospect.html"><div class="ic">✉</div><div><h3 data-t="card_prospect"></h3><p data-t="card_prospect_txt"></p></div></a>
+  <a class="card placa" href="../oi-legal/web/legal.html"><div class="ic">⚖</div><div><h3 data-t="card_legal"></h3><p data-t="card_legal_txt"></p></div></a>
+</div>
+<a class="ad" id="ad" hidden><img id="ad-img" alt=""><b id="ad-titlu"></b><em><i id="ad-pref"></i> <span id="ad-text"></span></em><u id="ad-btn"></u><button type="button" id="ad-x" class="ad-x">×</button></a>
+<dialog id="dlg"><form id="dlg-form" method="dialog">
+  <h2 id="dlg-title"></h2>
+  <label for="dlg-url" data-t="dlg_url"></label><input id="dlg-url" autocomplete="off" spellcheck="false" placeholder="exemple.fr">
+  <label for="dlg-name" data-t="dlg_name"></label><input id="dlg-name" autocomplete="off">
+  <p id="dlg-err"></p>
+  <div class="actions"><button id="dlg-cancel" type="button" data-t="dlg_cancel"></button><button id="dlg-ok" type="submit" data-t="dlg_ok"></button></div>
+</form></dialog>
+<div id="menu" hidden><button data-act="rename" data-t="tile_rename"></button><button data-act="left" data-t="tile_left"></button><button data-act="right" data-t="tile_right"></button><button data-act="delete" data-t="tile_delete"></button></div>
+<script src="start.js"></script>
+<script src="reclama.js"></script>
+</body></html>
